@@ -26,6 +26,7 @@ nest_asyncio
 ipykernel
 math_verify
 
+Deprecated
 jinja2
 regex
 sympy
