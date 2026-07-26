@@ -19,6 +19,7 @@ def get_model(model_name: str, **kwargs):
     elif model_name in (
         "GSAI-ML/LLaDA-8B-Instruct",
         "GSAI-ML/LLaDA-8B-Base",
+        "GSAI-ML/LLaDA-1.5",
     ):
         try:
             from .llada import LLaDAModelLM as LLaDA
@@ -56,6 +57,7 @@ def get_special_tokens(model_name: str, tokenizer: AutoTokenizer):
     elif model_name in (
         "GSAI-ML/LLaDA-8B-Instruct",
         "GSAI-ML/LLaDA-8B-Base",
+        "GSAI-ML/LLaDA-1.5",
     ):
         return {
             'eos_token': {
